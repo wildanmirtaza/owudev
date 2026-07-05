@@ -1,0 +1,24 @@
+* {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* .back-face {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  transform: rotateY(180deg);
+  transition: transform 0.5s ease; 
+}
+
+.group:hover .back-face {
+  display: block;
+  transform: rotateY(0deg);
+}
+
+.group:hover .front-face {
+  display: none;
+} */
